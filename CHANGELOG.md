@@ -3,7 +3,9 @@
 All notable changes to this repository. Dates are ISO (`YYYY-MM-DD`).
 
 ## [Unreleased]
+<!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
 
+## [0.1.0] - 2026-11-30
 ### Added
 
 - `tools/verify.py` — one tree-level gate: `check.py --self-test` → rebuild every
